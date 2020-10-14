@@ -1,3 +1,14 @@
+<!--ToC-->
+* [Config Structure](#config-structure)
+* [Config consistency](#config-consistency)
+* [Version](#version)
+* [General Settings](#general-settings)
+* [World Settings](#world-settings)
+  * [Boss Bar Settings](#boss-bar-settings)
+  * [Night Selection](#night-selection)
+  * [Night Settings](#night-settings)
+ 
+<!--/ToC-->
 Welcome to the configuration page.\
 Blood Nights is highly configurable. This results in a large config. The config will be set up with some reasonable default values, which you might want to change. So please read this section carefully.
 
