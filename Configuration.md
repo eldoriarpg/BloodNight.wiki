@@ -183,12 +183,12 @@ Determines when a night will end. On this tick the plugin will end a blood night
 
 **startCommands**\
 A list of commands which should be executed on start of a blood night.\
-Supported placeholders:\
+Supported placeholders:
 - `{world}` will be replaced with the name of the world
 
 **endCommands**\
 A list of commands which should be executed on end of a blood night.\
-Supported placeholders:\
+Supported placeholders:
 - `{world}` will be replaced with the name of the world
 
 **overrideNightDuration** `default: false`\
