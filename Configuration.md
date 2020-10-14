@@ -139,7 +139,7 @@ This will enable or disable blood nights in a world. Setting this to false will 
 
 **creeperBlockDamage** `default: false`\
 Valid Values: `true`, `false`\
-Creeper deal damage through explosions. If you use world guard or any other plugin, which suppresses the explosion of a creeper they will not deal any damage. Setting this to true will prevent creepers from making block damage, but still allows them to deal player damage. This counts for all Creepers in a world even when a blood night is not active.
+Creeper deal damage through explosions. If you use world guard or any other plugin, which suppresses the explosion of a creeper they will not deal any damage. Setting this to `false` will prevent creepers from making block damage, but still allows them to deal player damage. This counts for all Creepers in a world even when a blood night is not active.
 
 ## Boss Bar Settings
 **enabled** `default: true`\
