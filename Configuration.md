@@ -194,7 +194,8 @@ Supported placeholders:\
 **overrideNightDuration** `default: false`\
 Valid Values: `true`, `false`\
 Set this to true if you want to set the duration of a blood night by yourself.\
-If set to true the plugin will stop the time in the world and set it by itself. This can probably interfere with plugins, which manage the time of the world by themself. E.G. CMI real world time.
+If set to true the plugin will stop the time in the world and set it by itself.\
+_This can probably interfere with plugins, which manage the time of the world by themself. E.G. CMI real world time._
 
 **nightDuration** `default: 600`\
 The time a night should last in seconds. This is the time which needs to be passed between start and end tick of the blood night.
