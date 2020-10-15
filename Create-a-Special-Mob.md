@@ -160,17 +160,6 @@ Following events are valid:
     }
 
     /**
-     * Attemts to remove the base entity.
-     * This should not be overridden unless your entity has a extension.
-     * If you override this just remove the extension and call super afterwards.
-     */
-    public void remove() {
-        if (getBaseEntity().isValid()) {
-            getBaseEntity().remove();
-        }
-    }
-
-    /**
      * This event is called when a entity which is tagged as special mob extension receives damage. This will be most
      * likely the passenger or the carrier of a special mob.
      * This event should be used for damage synchronization.
