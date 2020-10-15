@@ -1,3 +1,12 @@
+<!--ToC-->
+* [Creating a new Special Mob Class](#creating-a-new-special-mob-class)
+* [Extended Mobs](#extended-mobs)
+* [Add Mob logic.](#add-mob-logic)
+* [Utils for Special Mobs](#utils-for-special-mobs)
+  * [SpecialMobUtil](#specialmobutil)
+* [Registering your special mob](#registering-your-special-mob)
+ 
+<!--/ToC-->
 Creating a new Special Mob is fairly simple.\
 It requires only basic knowledge about Java and the Spigot API.
 
