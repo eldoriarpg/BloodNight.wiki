@@ -211,3 +211,131 @@ _This can probably interfere with plugins, which manage the time of the world by
 **nightDuration** `default: 600`\
 The time a night should last in seconds. This is the time which needs to be passed between start and end tick of the blood night.
 
+## Mob Settings
+Mob Settings can be managed via the `manageMobs` and `manageMob` command.\
+Its highly advised to do this. especially for the drop settings.
+
+**displayMobNames** `default: true`\
+If true the special mobs will be named with the name of their special mob type. The display name can be defined in the [MobSetting](Configuration#MobSetting) of each mob.
+
+**damageMultiplier** `default: 2`\
+Valid Values: `1-200`\
+This value will be multiplied with the attack damage of each special mob. This value can and will be overridden by custom settings for each mob.
+
+**healthMultiplier** `default: 2`\
+Valid Values: `1-200`\
+This value will be multiplied with the health of each special mob. This value can and will be overridden by custom settings for each mob.
+
+**ExperienceMultiplier** `default: 4`\
+Valid Values: `1-200`\
+This value will be multiplied with the dropped exp of each special mob.
+
+**forcePhantoms** `default: true`\
+Valid Values: `true`, `false`\
+If true the last slept duration of each player will be changed to a large value which forces phantom spawns on them. The last slept duration will be reverted when leaving a blood night world or when the blood night ends.
+
+**spawnPercentage** `default: 80`\
+Valid Values: `1-100`\
+This defines the probability that a spawned mob will be converted to a special Mob. Setting this to 100 means that every spawned mob will become a special mob.
+
+**defaultDrop**\
+A list of weighted default Drops. Its highly recommended to add drops ingame. Otherwise see [Drops](Configuration#Drops) if you like the risk of deserialization errors.\
+Default drops can and will be overridden by a custom [MobSetting](Configuration#MobSetting).
+
+**naturalDrops** `default: true`\
+Valid Values: `true`, `false`\
+This defines if special Mobs should also drop their vanilla drops or if they only should drop items which are defined by the plugin.
+
+**dropAmount** `default: 3`\
+Valid Values: `0-200`\
+This defines how many custom drops will be added to the drop list on mob death. The resulting value will be between 1 and `dropAmount`, if drop amount is not 0.
+
+### Mob Types
+This section can be accessed by the `manageMob` command.\
+The section is grouped by mob types.\
+Each group contains one or more MobSetting entries.
+
+#### MobSetting
+A Mob Setting is a individual setting for each mob. It allows to change values and drops for each mob individually.\
+This section will be generated with fixed default values, which might not be reasonable for all mobs. If you want to go ahead as fast as possible you may use the [recommended Mob Settings](Preconfigured-Mobs).\
+You may also see the [Special Mob](Special-Mobs) page for a overview of all available special mobs.
+
+**mobName**\
+This is the internal name of the mob. Don't change it. Otherwise the entry will be deleted.
+
+**displayName**
+The default mob name. You may use `§` for color codes. Not that the max size is 16 for names in minecraft.
+
+**active** `default: true`\
+Valid Values: `true`, `false`\
+If set to true the mob can be spawned.
+
+**dropAmount** `default: true`\
+Valid Values: `true`, `false`\
+This defines how many custom drops will be added to the drop list on mob death. The resulting value will be between 1 and `dropAmount`, if drop amount is not 0.
+
+**overrideDefaultDrops** `default: false`\
+Valid Values: `true`, `false`\
+If set to true only  drops from the mob drops will be used and the defined default drops will be ignored.
+
+**drops**\
+A list of weighted drops. Its highly recommended to add drops ingame. Otherwise see [Drops](Configuration#Drops) if you like the risk of deserialization errors.\
+Default drops can and will be overridden by a custom [MobSetting](Configuration#MobSetting).
+
+**healthModifier** `default: DEFAULT`\
+Valid Values: `DEFAULT`, `MULTIPLY`, `VALUE`\
+This defined how the health of the mob will be calculated.\
+`DEFAULT` will use the settings defined in [Mob Settings](Configuration#Mob-Settings).\
+`MULTIPLY` will multiply the value of the mob by the given amount.\
+`VALUE` will set the value to a specific value and not based on the initial value.
+
+**health** `default: 2`\
+Valid Values: `1-2048`\
+The health modifier which will be applied based on the setting above.
+
+**damageModifier** `default: DEFAULT`\
+Valid Values: `DEFAULT`, `MULTIPLY`, `VALUE`\
+This defined how the damage of the mob will be calculated.\
+`DEFAULT` will use the settings defined in [Mob Settings](Configuration#Mob-Settings).\
+`MULTIPLY` will multiply the value of the mob by the given amount.\
+`VALUE` will set the value to a specific value and not based on the initial value.
+
+**damage** `default: 2`\
+Valid Values: `1-2048`\
+The damage modifier which will be applied based on the setting above.
+
+### Vanilla Mob Settings
+The vanilla settings will alter values of the vanilla mobs which will be spawned or are already present during a blood night.
+
+**damageMultiplier** `default: 2`\
+Valid Values: `0.0-2048.0`\
+This defines how much damage monsters should deal to players based on their normal damage.
+
+**healthMultiplier** `default: 2`\
+Valid Values: `0.0-2048.0`\
+This defines how much health monsters should have based on their normal health. This is done by changing the value of the damage event. This will result in the players making less damage instead of the monsters having more health.
+
+**vanillaDropMode** `default: VANILLA`\
+Valid Values: `VANILLA`, `COMBINE`, `CUSTOM`\
+This values defined what the vanilla mobs should drop.\
+`VANILLA` only vanilla drops multiplied by the dropMultiplier defined in [Mob Settings](Configuration#Mob-Settings).\
+`COMBINE` will combine the vanilla drops with some of the default drops based on the `extraDrops` value.
+`CUSTOM` will drop the default drops based on the `extraDrops` value.
+
+**extraDrops** `default: 1`\
+Valid Values: `1-2048`\
+This will add the amount of drops from the default drops to the droplist, if the `vanillaDropMode` is set to `COMBINE` or `CUSTOM`
+
+# Shared Config Objects
+
+## Drops
+A Drop holds a item stack and a weight.\
+The item stack is serialized by minecraft. Therefore ots adivsed to not add it by hand. Use the ingame drop setting commands.
+
+**itemStack**\
+The Item stack serialized by minecraft.
+
+**weight** `default: 1`\
+The weight defined how comman a item is to get dropped. Higher weight results in more common drops. Its not considered to be procentual.\
+The item is choosen based on the total drop weight of a drop set, which can be different for every mob, because it is combined by default and mob drops.\
+If you have two items A with a weight of 1 and B with a weight of 100 the chance to get item A is 1:100.
