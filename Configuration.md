@@ -286,7 +286,7 @@ If set to true only  drops from the mob drops will be used and the defined defau
 
 **drops**\
 A list of weighted drops. Its highly recommended to add drops ingame. Otherwise see [Drops](Configuration#Drops) if you like the risk of deserialization errors.\
-Default drops can and will be overridden by a custom [MobSetting](Configuration#MobSetting).
+Default drops can and will be overridden by a custom [MobSetting](Configuration#Mob-Setting).
 
 **healthModifier** `default: DEFAULT`\
 Valid Values: `DEFAULT`, `MULTIPLY`, `VALUE`\
