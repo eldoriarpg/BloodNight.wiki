@@ -1,4 +1,4 @@
-[Blood Night](Blood-Night)\
+[Blood Night](Home)\
 **Features:**\
 [Features](Features)\
 [Special Mobs](Special-Mobs)\
