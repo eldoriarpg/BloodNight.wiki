@@ -222,7 +222,7 @@ Mob Settings can be managed via the `manageMobs` and `manageMob` command.\
 Its highly advised to do this. especially for the drop settings.
 
 **displayMobNames** `default: true`\
-If true the special mobs will be named with the name of their special mob type. The display name can be defined in the [MobSetting](Configuration#MobSetting) of each mob.
+If true the special mobs will be named with the name of their special mob type. The display name can be defined in the [Mob Setting](Configuration#Mob-Setting) of each mob.
 
 **damageMultiplier** `default: 2`\
 Valid Values: `1-200`\
@@ -246,7 +246,7 @@ This defines the probability that a spawned mob will be converted to a special M
 
 **defaultDrop**\
 A list of weighted default Drops. Its highly recommended to add drops ingame. Otherwise see [Drops](Configuration#Drops) if you like the risk of deserialization errors.\
-Default drops can and will be overridden by a custom [MobSetting](Configuration#MobSetting).
+Default drops can and will be overridden by a custom [Mob Setting](Configuration#Mob-Setting).
 
 **naturalDrops** `default: true`\
 Valid Values: `true`, `false`\
@@ -259,7 +259,7 @@ This defines how many custom drops will be added to the drop list on mob death. 
 ### Mob Types
 This section can be accessed by the `manageMob` command.\
 The section is grouped by mob types.\
-Each group contains one or more MobSetting entries.
+Each group contains one or more Mob Setting entries.
 
 #### Mob Setting
 A Mob Setting is a individual setting for each mob. It allows to change values and drops for each mob individually.\
@@ -286,7 +286,7 @@ If set to true only  drops from the mob drops will be used and the defined defau
 
 **drops**\
 A list of weighted drops. Its highly recommended to add drops ingame. Otherwise see [Drops](Configuration#Drops) if you like the risk of deserialization errors.\
-Default drops can and will be overridden by a custom [MobSetting](Configuration#Mob-Setting).
+Default drops can and will be overridden by a custom [Mob Setting](Configuration#Mob-Setting).
 
 **healthModifier** `default: DEFAULT`\
 Valid Values: `DEFAULT`, `MULTIPLY`, `VALUE`\
