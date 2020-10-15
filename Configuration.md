@@ -7,6 +7,12 @@
   * [Boss Bar Settings](#boss-bar-settings)
   * [Night Selection](#night-selection)
   * [Night Settings](#night-settings)
+  * [Mob Settings](#mob-settings)
+    * [Mob Types](#mob-types)
+      * [Mob Setting](#mob-setting)
+    * [Vanilla Mob Settings](#vanilla-mob-settings)
+* [Shared Config Objects](#shared-config-objects)
+  * [Drops](#drops)
  
 <!--/ToC-->
 Welcome to the configuration page.\
@@ -255,7 +261,7 @@ This section can be accessed by the `manageMob` command.\
 The section is grouped by mob types.\
 Each group contains one or more MobSetting entries.
 
-#### MobSetting
+#### Mob Setting
 A Mob Setting is a individual setting for each mob. It allows to change values and drops for each mob individually.\
 This section will be generated with fixed default values, which might not be reasonable for all mobs. If you want to go ahead as fast as possible you may use the [recommended Mob Settings](Preconfigured-Mobs).\
 You may also see the [Special Mob](Special-Mobs) page for a overview of all available special mobs.
