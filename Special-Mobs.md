@@ -12,8 +12,8 @@
 Special Mobs are the core feature of Blood Night.\
 Every time a mob is spawned during a blood night it will be converted to a special mob based on a probability you defined.\
 These mobs will have special behavior and skills which differ from their normal behavior.\
-What mobs exists and what they do is on this page.\
-If you have Ideas for new mobs just open a issue and write what your mob should do. I will add it as soon as possible.\
+Which mobs exist and what they do is on this page.\
+If you have ideas for new mobs just open a issue and write what your mob should do. I will add it as soon as possible.\
 You can also add your own special mob via a PR. See the [Create a Special Mob Page](Create-a-Special-Mob).
 
 Special Mobs are grouped by types. A Mob of this type or subtype can become a special mob.\
