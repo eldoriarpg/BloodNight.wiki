@@ -1,3 +1,14 @@
+<!--ToC-->
+* [Creeper](#creeper)
+* [Enderman](#enderman)
+* [Phantom](#phantom)
+* [Rider (Spider)](#rider-spider)
+* [Skeleton](#skeleton)
+* [Slime](#slime)
+* [Witch](#witch)
+* [Zombie](#zombie)
+ 
+<!--/ToC-->
 Special Mobs are the core feature of Blood Night.\
 Every time a mob is spawned during a blood night it will be converted to a special mob based on a probability you defined.\
 These mobs will have special behavior and skills which differ from their normal behavior.\
