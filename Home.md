@@ -1,4 +1,6 @@
-Welcome to the BloodNight wiki!
+Welcome to the Blood Night wiki!
+
+If you don't know what Blood Night is, you may want to take a look at our [feature](feature) page.
 
 This wiki contains a lot of useful information regarding the configuration and behavior of Blood Night.\
 Before starting with using the plugin you should read through the [Configuration](Configuration) page.
