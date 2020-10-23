@@ -1,3 +1,16 @@
+<!--ToC-->
+* [About](#about)
+* [Help](#help)
+* [Cancel Night](#cancel-night)
+* [Force Night](#force-night)
+* [Manage Mobs](#manage-mobs)
+* [Manage Mob](#manage-mob)
+* [Manage Night](#manage-night)
+* [Manage Worlds](#manage-worlds)
+* [Reload](#reload)
+* [Spawn Mob](#spawn-mob)
+ 
+<!--/ToC-->
 You wont need complicated commands.\
 You may use the clickable chat UI of the plugin to configure everything.\
 Therefore I will not display the complete syntax for every command here. I will show you the entry point which triggers the chat UI.
