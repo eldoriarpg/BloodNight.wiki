@@ -168,13 +168,16 @@ _The night selection can't be changed currently via ingame commands. This will b
 
 **nightSelectionType** `default: RANDOM`\
 Valid Values: `RANDOM`, `MOON_PHASE`, `INTERVAL`\
-This sets the mode which is used to determine if a night will become a blood night or not.
+This sets the mode which is used to determine if a night will become a blood night or not.\
+Based on the value here one of the values below is used to determine if a night becomes a blood night.
 
 **probability** `default: 60`\
 If `RANDOM` is chosen this will set the probability of a blood night. Setting this to 100 means that every night will be a blood night.
 
 **phases** `default: ['0:0', '1:10', '2:20', '3:40', '4:100', '5:40', '6:20', '7:10']`\
 If `MOON_PHASE` is chosen this will set the probability of a blood night depending on the current moon phase.\
+The syntax is `phase:percentage`. So you can change the value after `:` to your advantage to a value between 0 and 100. Dont change the value before the `:`. Otherwise a new entry will be generated and the invalid values will be removed.\
+The current moon phase will be determined by the plugin depending on the world time.
 The moon phase in minecraft is divided into 8 phases, where 0 is a full moon and 4 is a new moon. [wiki](https://minecraft.gamepedia.com/Moon#Phases)
 
 **interval** `default: 5`\
