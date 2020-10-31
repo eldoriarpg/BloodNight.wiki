@@ -37,11 +37,14 @@ config.yml
   ┣━ mobTick
   ┣━ blindness
   ┣━ joinWorldWarning
-  ┗━ debug
+  ┣━ debug
+  ┣━ updateReminder
+  ┗━ autoUpdater
 ┗━ worldSettings # manages general settings for the plugin in a world
   ┣━ worldName
   ┣━ enabled
   ┣━ creeperBlockDamage
+  ┣━ alwaysManageCreepers
   ┣━ bossBarSettings # manages the layout and appearance of the boss bar
     ┣━ enabled
     ┣━ title
@@ -133,6 +136,16 @@ This will disable or enable a warning, when a players joins or leaves a blood wo
 Valid Values: `true`, `false`\
 You like spam and a lot of prints on your console? Set this to true. Otherwise you wont need it...
 
+**updateReminder** `default: true`\
+Valid Values: `true`, `false`\
+This enabled the update reminder. The plugin will check once on startup if a new version is available.
+
+**autoUpdater** `default: false`\
+Valid Values: `true`, `false`\
+If you use the update reminder you can use the auto updater as well.\
+This Updater is pretty secure and wont break anything.
+It just downloads the new version from our servers, checks the hash of the file and saves is to your update folder. Bukkit will install this update after a restart.
+
 # World Settings
 The world settings are a huge section of settings. Most of them can be changed via ingame commands.
 
@@ -146,6 +159,10 @@ This will enable or disable blood nights in a world. Setting this to false will 
 **creeperBlockDamage** `default: false`\
 Valid Values: `true`, `false`\
 Creeper deal damage through explosions. If you use world guard or any other plugin, which suppresses the explosion of a creeper they will not deal any damage. Setting this to `false` will prevent creepers from making block damage, but still allows them to deal player damage. This counts for all Creepers in a world even when a blood night is not active.
+
+**alwaysManageCreepers** `default: true`\
+Valid Values: `true`, `false`\
+If the setting above is to true the block damage is always canceled. If you want to enable this only during blood nights set this to false.
 
 ## Boss Bar Settings
 **enabled** `default: true`\
