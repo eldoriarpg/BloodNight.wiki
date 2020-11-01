@@ -56,6 +56,11 @@ Syntax: `manageWorlds`\
 Permission: `bloodNight.admin.manageworld`\
 Manage the world settings for your server.
 
+# Night Selection
+Syntax: `nightSelection`\
+Permission: `bloodNight.admin.manageworld`\
+Manage the night selection settings for your server.
+
 # Reload
 Syntax: `reload`\
 Permission: `bloodNight.admin.reload`\
