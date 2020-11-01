@@ -7,6 +7,7 @@
 * [Manage Mob](#manage-mob)
 * [Manage Night](#manage-night)
 * [Manage Worlds](#manage-worlds)
+* [Night Selection](#night-selection)
 * [Reload](#reload)
 * [Spawn Mob](#spawn-mob)
  
@@ -69,4 +70,4 @@ Reload the plugin config.
 # Spawn Mob
 Syntax: `spawnmob <mobname>`\
 Permission: `bloodNight.admin.spawnmob`\
-Spawn a special mob.
+Spawn a special mob
