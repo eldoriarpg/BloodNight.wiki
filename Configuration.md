@@ -55,6 +55,7 @@ config.yml
     ┣━ probability
     ┣━ phases
     ┣━ interval
+    ┣━ intervalProbability
     ┗━ curInterval
   ┣━ night settings # manages the behavior of the plugin during a blood night
     ┣━ skippable
@@ -181,7 +182,7 @@ Valid Values: [look here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/bo
 Determines effects applied to the player. This is/list an array not a single value.
 
 ## Night Selection
-_The night selection can't be changed currently via ingame commands. This will be added in the future_\
+The night selection is fully configurable via ingame command `nightSelection`
 
 **nightSelectionType** `default: RANDOM`\
 Valid Values: `RANDOM`, `MOON_PHASE`, `INTERVAL`\
@@ -199,6 +200,9 @@ The moon phase in minecraft is divided into 8 phases, where 0 is a full moon and
 
 **interval** `default: 5`\
 If `INTERVAL` is chosen every Nth night will be a blood night.
+
+**intervalProbability** `default: 100`\
+If `INTERVAL` and the interval is matched, this probability value will be used to determine if this night becomes a blood night.
 
 **curInterval**\
 If `INTERVAL` is chosen this will represent the current count of the interval. Don't change this by yourself.
