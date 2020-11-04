@@ -34,7 +34,7 @@ The menu will look like this.\
 
 Click on `enable` next to the world name to enable blood night in a world.
 
-# Configuring general Mobs
+## Configuring general Mobs
 The general mob settings can be opened by `/bn manageMobs`. You will always edit the world you are currently in. You can also add the world name to change the settings of another world.
 
 ![](https://chojos.lewds.de/Handmade_SilverfoxCuckoo_is_Darkturquoise.png)
@@ -46,7 +46,7 @@ If you used the preconfigured mobs, changing the monster and damage health will 
 
 But you may want to change the settings of the vanilla mobs and you may want to set a drop mode.
 
-# Configuring Drops
+## Configuring Drops
 Configuring Drops is quite easy.\
 It can be done in general in the `manageMobs` settings or per mob in the `manageMob` settings. See below for the last one.
 When you click on [content] a inventory will open.\
@@ -62,4 +62,44 @@ After closing the UI click on the weight button.\
 Every item has a weight now. This can be a value between 1 and 100.\
 Raise the value with a left click and lower the value with a right click. Press shift to change the value by 10.\
 Close the inventory to save.
+
+## Configuring each mob
+Of course you can configure each mob for itself.\
+This menu is very familiar to the manageMobs menu.\
+You can open it by `/bn manageMob <group>` where group is the group of the mob. The tab completion will help you here.
+
+![](https://chojos.lewds.de/Icy_EstuarinecrocodileHamadryas_is_Basic.png)
+You can enable or disable every mob here.
+
+You can also set custom drops for every mob.\
+If you set custom drops you may want to override the default drops. If not the drops will be combined to one pool of items.
+
+## Configure your night
+Open the night settings with the `/bn manageNight` command.\
+The active setting here is the same than in world settings, so you may not want to change this here.
+
+![](https://chojos.lewds.de/Fair_BobolinkAndeancat_is_Kaleidoscopic.png)
+
+You may want to change the night begin and end here.\
+You may also want to override the night duration if you want to have longer nights.\
+The night duration setting will only be visible when override duration is enabled.
+
+## Configure Night Selection
+The night selection defines under which cases a night will become a blood night.\
+The menu can be opened by `/bn nightSelection`
+
+![](https://chojos.lewds.de/Distinct_ClamHeifer_is_Forceful.png)
+
+You may want to change the selection type here.
+
+The random selection will use a percentage to define if a night becomes a blood night.
+
+The moon phase will use a percentage based on the current moon phase.
+
+The interval will force a blood night every x nights. A percentage can be added here too.
+
+# Done
+You are done. You can use the `/bn forcenight` command to test your settings.\
+Good luck out there and dont get yourself killed too easy.\
+If you have any questions feel free to join our [discord](https://discord.gg/3bYny67).
 
