@@ -32,7 +32,7 @@ Thats sad because they are really powerfull.\
 While using blood night you will encounter a lot of these text uis.\
 Using them is very easy and intuitive.
 
-This is a example of a text gui:\
+This is an example of a text gui:\
 ![Text UI](https://chojos.lewds.de/Soft_LorikeetLimpet_is_Superb.png)
 
 There are different types of entries:
