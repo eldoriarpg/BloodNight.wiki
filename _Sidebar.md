@@ -3,7 +3,7 @@
 [Features](Features)\
 [Special Mobs](Special-Mobs)\
 **Configuration:**\
-[Getting Started](Getting-started)
+[Getting Started](Getting-started)\
 [Configuration](Configuration)\
 [Preconfigured Mobs](Preconfigured-Mobs)\
 [Commands & Permissions](Commands-&-Permissions)\
