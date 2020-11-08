@@ -1,3 +1,18 @@
+<!--ToC-->
+* [Installation](#installation)
+* [Configuration](#configuration)
+  * [Configuration File](#configuration-file)
+  * [Permissions](#permissions)
+  * [Text UIs](#text-uis)
+  * [Configuring your World.](#configuring-your-world)
+  * [Configuring general Mobs](#configuring-general-mobs)
+  * [Configuring Drops](#configuring-drops)
+  * [Configuring each mob](#configuring-each-mob)
+  * [Configure your night](#configure-your-night)
+  * [Configure Night Selection](#configure-night-selection)
+* [Done](#done)
+ 
+<!--/ToC-->
 Welcome to the getting started guide.\
 This guide will help you to perform a basic setup of blood night.
 
@@ -62,6 +77,10 @@ After closing the UI click on the weight button.\
 Every item has a weight now. This can be a value between 1 and 100.\
 Raise the value with a left click and lower the value with a right click. Press shift to change the value by 10.\
 Close the inventory to save.
+
+**Notice**
+After you saved an item it will not be exactly the same than before when taking it out of the inventory again. This is intended behaviour and is caused by nbt tags to serialize the inventory again for saving.
+The drops however will be the item you initially put in. So dont worry about this.
 
 ## Configuring each mob
 Of course you can configure each mob for itself.\
