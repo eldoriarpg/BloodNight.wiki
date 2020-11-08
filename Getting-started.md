@@ -78,8 +78,8 @@ Every item has a weight now. This can be a value between 1 and 100.\
 Raise the value with a left click and lower the value with a right click. Press shift to change the value by 10.\
 Close the inventory to save.
 
-**Notice**
-After you saved an item it will not be exactly the same than before when taking it out of the inventory again. This is intended behaviour and is caused by nbt tags to serialize the inventory again for saving.
+**Notice**\
+After you saved an item it will not be exactly the same than before when taking it out of the inventory again. This is intended behaviour and is caused by nbt tags to serialize the inventory again for saving.\
 The drops however will be the item you initially put in. So dont worry about this.
 
 ## Configuring each mob
