@@ -39,7 +39,8 @@ config.yml
   ┣━ joinWorldWarning
   ┣━ debug
   ┣━ updateReminder
-  ┗━ autoUpdater
+  ┣━ autoUpdater
+  ┗━ beeFix
 ┗━ worldSettings # manages general settings for the plugin in a world
   ┣━ worldName
   ┣━ enabled
@@ -144,13 +145,28 @@ You like spam and a lot of prints on your console? Set this to true. Otherwise y
 
 **updateReminder** `default: true`\
 Valid Values: `true`, `false`\
-This enabled the update reminder. The plugin will check once on startup if a new version is available.
+This enabled the update reminder. The plugin will check once on startup and every 6 hours if a new version is available.
 
 **autoUpdater** `default: false`\
 Valid Values: `true`, `false`\
 If you use the update reminder you can use the auto updater as well.\
 This Updater is pretty secure and wont break anything.
 It just downloads the new version from our servers, checks the hash of the file and saves is to your update folder. Bukkit will install this update after a restart.
+
+**beeFix** `default: false`\
+Valid Values: `true`, `false`\
+If you used the plugin pre 0.7.0 you may have encountered the message `Skipping Entity with id`. Turn this on to fix it. Leave it enabled till the messages disappear. Do not activate it when you dont see these messages.
+
+How did this happen? Let me tell you a story:
+There was once a world where bees werent allowed to spawn.\
+But one day a plugin bypassed this and released a bee into this world.\
+The purpose of this bee was to carry a creeper to make the creeper fly.\
+But the bee got in an argument with the creeper and left it.\
+After some time the bee found a bee hive and entered it.\
+Sadly the bee wasnt happy and wanted to leave the bee hive again, but the bee couldn't. Bee spawning was forbidden.\
+The force that pushed the bee back was so strong that the bee forgot their entity id.\
+But without it the server would skip the bee every time the bee tries to leave the hive.\
+The end.
 
 # World Settings
 The world settings are a huge section of settings. Most of them can be changed via ingame commands.
