@@ -157,7 +157,7 @@ It just downloads the new version from our servers, checks the hash of the file 
 Valid Values: `true`, `false`\
 If you used the plugin pre 0.7.0 you may have encountered the message `Skipping Entity with id`. Turn this on to fix it. Leave it enabled till the messages disappear. Do not activate it when you dont see these messages.
 
-How did this happen? Let me tell you a story:
+How did this happen? Let me tell you a story:\
 There was once a world where bees werent allowed to spawn.\
 But one day a plugin bypassed this and released a bee into this world.\
 The purpose of this bee was to carry a creeper to make the creeper fly.\
