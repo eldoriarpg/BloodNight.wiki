@@ -54,6 +54,11 @@ config.yml
     ┣━ nightSelectionType
     ┣━ probability
     ┣━ phases
+    ┣━ phasesCustom
+    ┣━ period
+    ┣━ currCurvePos
+    ┣━ minCurveVal
+    ┣━ maxCurveVal
     ┣━ interval
     ┣━ intervalProbability
     ┗━ curInterval
@@ -185,18 +190,43 @@ Determines effects applied to the player. This is/list an array not a single val
 The night selection is fully configurable via ingame command `nightSelection`
 
 **nightSelectionType** `default: RANDOM`\
-Valid Values: `RANDOM`, `MOON_PHASE`, `INTERVAL`\
+Valid Values: `RANDOM`, `MOON_PHASE`, `REAL_MOON_PHASE`, `INTERVAL`, `PHASE`, `CURVE`\
 This sets the mode which is used to determine if a night will become a blood night or not.\
 Based on the value here one of the values below is used to determine if a night becomes a blood night.
+* RANDOM: Just random based
+* MOON_PHASE: Based on ingame moon phase and phase probability
+* REAL_MOON_PHASE: Based on real world moon phase and phase probability
+* INTERVAL: Every x night will be a blood night based on a probability
+* PHASE: Every day has its own predefined probability
+* CURVE: Every day has its own probability based on a min and max probability defined by a curve.
 
 **probability** `default: 60`\
 If `RANDOM` is chosen this will set the probability of a blood night. Setting this to 100 means that every night will be a blood night.
 
 **phases** `default: ['0:0', '1:10', '2:20', '3:40', '4:100', '5:40', '6:20', '7:10']`\
-If `MOON_PHASE` is chosen this will set the probability of a blood night depending on the current moon phase.\
+If `MOON_PHASE` or `REAL_MOON_PHASE` is chosen this will set the probability of a blood night depending on the current moon phase.\
 The syntax is `phase:percentage`. So you can change the value after `:` to your advantage to a value between 0 and 100. Dont change the value before the `:`. Otherwise a new entry will be generated and the invalid values will be removed.\
 The current moon phase will be determined by the plugin depending on the world time.
 The moon phase in minecraft is divided into 8 phases, where 0 is a full moon and 4 is a new moon. [wiki](https://minecraft.gamepedia.com/Moon#Phases)
+
+**phasesCustom**\
+If `PHASE` is chosen this will set the probability of a blood night depending on the current phase.\
+The syntax is `phase:percentage`. So you can change the value after `:` to your advantage to a value between 0 and 100.\
+So you can define a phase of a max length of 54. Every day in this phase can has it own probability.
+
+**curPhase**\
+Don't change this.
+
+**period** `default: 10`\
+If `CURVE` is chosen the probability will be defined by a curve with a max and a min value.\
+The length this curve is the period.\
+This means that the max or min probability for a blood night take place every <period> days.
+
+**minCurvePos** `default: 20`\
+The min probability of the curve.
+
+**minCurvePos** `default: 80`\
+The min probability of the curve.
 
 **interval** `default: 5`\
 If `INTERVAL` is chosen every Nth night will be a blood night.
