@@ -85,8 +85,8 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damageModifier: MULTIPLY
         damage: 2.0
       - ==: bloodNightMobSetting
-        mobName: FlyingCreeper
-        displayName: Flying Creeper
+        mobName: GhostCreeper
+        displayName: Ghost Creeper
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
