@@ -272,11 +272,13 @@ Determines when a night will end. On this tick the plugin will end a blood night
 A list of commands which should be executed on start of a blood night.\
 Supported placeholders:
 - `{world}` will be replaced with the name of the world
+- `{player}` will be replaced with the name of the player. If a player placeholder is set the command will be executed one time per world player.
 
 **endCommands**\
 A list of commands which should be executed on end of a blood night.\
 Supported placeholders:
 - `{world}` will be replaced with the name of the world
+- `{player}` will be replaced with the name of the player. If a player placeholder is set the command will be executed one time per world player.
 
 **overrideNightDuration** `default: false`\
 Valid Values: `true`, `false`\
