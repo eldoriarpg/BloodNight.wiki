@@ -216,6 +216,8 @@ Based on the value here one of the values below is used to determine if a night 
 * PHASE: Every day has its own predefined probability
 * CURVE: Every day has its own probability based on a min and max probability defined by a curve.
 
+![Curve Representation](https://chojos.lewds.de/curve.png)
+
 **probability** `default: 60`\
 If `RANDOM` is chosen this will set the probability of a blood night. Setting this to 100 means that every night will be a blood night.
 
