@@ -468,7 +468,7 @@ Valid values: `0.0-2.0`\
 Pitch values. Every time the sound is played one random value will be chosen.
 
 **volume**\
-Valid values: `0.0-2.0`\
+Valid values: `0.0-1.0`\
 Volume values. Every time the sound is played one random value will be chosen.
 
 If you want to add new sound use this template
