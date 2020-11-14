@@ -11,8 +11,10 @@
     * [Mob Types](#mob-types)
       * [Mob Setting](#mob-setting)
     * [Vanilla Mob Settings](#vanilla-mob-settings)
+  * [Sound Settings](#sound-settings)
 * [Shared Config Objects](#shared-config-objects)
   * [Drops](#drops)
+  * [Sound Entry](#sound-entry)
  
 <!--/ToC-->
 Welcome to the configuration page.\
