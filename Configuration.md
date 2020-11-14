@@ -18,8 +18,6 @@
 Welcome to the configuration page.\
 Blood Nights is highly configurable. This results in a large config. The config will be set up with some reasonable default values, which you might want to change. So please read this section carefully.
 
-
-
 # Config Structure
 The config is structured in two main parts.\
 The `generalSettings`  which manage the general behavior of the plugin and some other general things.\
@@ -30,6 +28,7 @@ You will find a complete overview about the config structure below. Most of the 
 ```
 config.yml
 ┣━ version #the version number
+┣━ debug
 ┣━ generalSettings
   ┣━ language
   ┣━ broadcastLevel
@@ -37,11 +36,15 @@ config.yml
   ┣━ mobTick
   ┣━ blindness
   ┣━ joinWorldWarning
-  ┣━ debug
   ┣━ updateReminder
   ┣━ autoUpdater
   ┗━ beeFix
-┗━ worldSettings # manages general settings for the plugin in a world
+```
+
+Each world has its own config file.
+```
+worldSettings/worldname.yml
+┣━ settings # manages general settings for the plugin in a world
   ┣━ worldName
   ┣━ enabled
   ┣━ creeperBlockDamage
@@ -99,6 +102,13 @@ config.yml
         ┣━ health
         ┣━ damageModifier
         ┗━ damage
+  ┗━ soundSettings
+    ┣━ minInterval
+    ┣━ maxInterval
+    ┣━ channel
+    ┣━ startSounds
+    ┣━ endSounds
+    ┗━ randomSounds
 ```
 
 # Config consistency
@@ -406,6 +416,31 @@ This values defined what the vanilla mobs should drop.\
 Valid Values: `1-2048`\
 This will add the amount of drops from the default drops to the droplist, if the `vanillaDropMode` is set to `COMBINE` or `CUSTOM`
 
+## Sound Settings
+**minInterval** `default: 10`\
+Valid Values: `1-1000`\
+The minimum interval of a random sound
+
+**minInterval** `default: 10`\
+Valid Values: `1-1000`\
+The maximum interval of a random sound
+
+**channel** `default: AMBIENT`\
+Valid Values: [Every value listed here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/SoundCategory.html)\
+The sound channel where the sound should be played.
+
+**startSounds**\
+Valid Values: [Sounds](#Sound-Entry)\
+A list of sounds played at the start of a blood night. All sound will be played at the same time.
+
+**endSounds**\
+Valid Values: [Sounds](#Sound-Entry)\
+A list of sounds played at the endof a blood night. All sound will be played at the same time.
+
+**randomSounds**\
+Valid Values: [Sounds](#Sound-Entry)\
+A list of sounds played during a blood night. One sound will be picked per player with a custom interval. Different sounds will be played to the players at different times.
+
 # Shared Config Objects
 
 ## Drops
@@ -419,3 +454,30 @@ The Item stack serialized by minecraft.
 The weight defined how comman a item is to get dropped. Higher weight results in more common drops. Its not considered to be procentual.\
 The item is choosen based on the total drop weight of a drop set, which can be different for every mob, because it is combined by default and mob drops.\
 If you have two items A with a weight of 1 and B with a weight of 100 the chance to get item A is 1:100.
+
+## Sound Entry
+A entry which defines a sound.
+
+**sound**\
+Valid Values: [All Sounds listed here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)\
+The sound of the sound entry.\
+To test the sound you can use the `playsound` command ingame. The enum value will be the same with `_` instead of `.`
+
+**pitch**\
+Valid values: `0.0-2.0`\
+Pitch values. Every time the sound is played one random value will be chosen.
+
+**volume**\
+Valid values: `0.0-2.0`\
+Volume values. Every time the sound is played one random value will be chosen.
+
+If you want to add new sound use this template
+```yaml
+    - ==: bloodNightSoundEntry
+      sound: 
+      pitch:
+      - 0.8
+      - 1.0
+      volume:
+      - 1.0
+```
