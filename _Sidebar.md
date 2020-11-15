@@ -7,5 +7,6 @@
 [Configuration](Configuration)\
 [Preconfigured Mobs](Preconfigured-Mobs)\
 [Commands & Permissions](Commands-&-Permissions)\
+[Placeholders](Placeholders)\
 **Contributing:**\
 [Add a Special Mob](Create-a-Special-Mob)
