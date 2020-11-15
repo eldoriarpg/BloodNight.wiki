@@ -13,3 +13,22 @@ The **[Preconfigured Mobs](Preconfigured-Mobs)** helps you with a quick start.
 If you want to contribute and add your own Special Mob look **[here](Create-a-Special-Mob)**.
 
 If you want a overview about the current implemented Mobs look **[here](Special-Mobs)**.
+
+## Dependencies
+
+[![](https://jitpack.io/v/de.eldoria/BloodNight.svg)](https://jitpack.io/#de.eldoria/BloodNight)
+
+```xml
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
+```
+
+```xml
+        <dependency>
+            <groupId>de.eldoria</groupId>
+            <artifactId>BloodNight</artifactId>
+            <version>0.8.1</version>
+        </dependency>
+```
