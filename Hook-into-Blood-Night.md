@@ -38,7 +38,7 @@ Blood Night uses maven as dependency management.
 ```
 
 # Getting a API Instance
-To get a API instance for Blood Night you can get yourself a BloodNightAPI instance.
+To hook into Blood Night you can get yourself a BloodNightAPI instance.
 
 ```java
 IBloodNightAPI bloodNightAPI = BloodNight.getBloodNightAPI();
