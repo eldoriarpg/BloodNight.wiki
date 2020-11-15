@@ -9,4 +9,5 @@
 [Commands & Permissions](Commands-&-Permissions)\
 [Placeholders](Placeholders)\
 **Contributing:**\
-[Add a Special Mob](Create-a-Special-Mob)
+[Add a Special Mob](Create-a-Special-Mob)\
+[Hook into Blood Night](Hook-into-Blood-Night)
