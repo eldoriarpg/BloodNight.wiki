@@ -14,8 +14,9 @@ If you want to contribute and add your own Special Mob look **[here](Create-a-Sp
 
 If you want a overview about the current implemented Mobs look **[here](Special-Mobs)**.
 
-## Dependencies
+## Blood Night as Dependency
 
+**Latest Version:**\
 [![](https://jitpack.io/v/de.eldoria/BloodNight.svg)](https://jitpack.io/#de.eldoria/BloodNight)
 
 ```xml
@@ -29,6 +30,6 @@ If you want a overview about the current implemented Mobs look **[here](Special-
         <dependency>
             <groupId>de.eldoria</groupId>
             <artifactId>BloodNight</artifactId>
-            <version>0.8.1</version>
+            <version>{version}</version>
         </dependency>
 ```
