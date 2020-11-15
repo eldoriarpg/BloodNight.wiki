@@ -94,7 +94,7 @@ public interface IBloodNightAPI {
      * <p>
      * If no blood night is active this method will always return 0.
      *
-     * @return the percten between 100 and 0.
+     * @return the percent between 100 and 0.
      */
     double getPercentleft(World world);
 
