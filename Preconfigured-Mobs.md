@@ -7,7 +7,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
       Enderman:
       - ==: bloodNightMobSetting
         mobName: FearfulEnderman
-        displayName: Fearful Enderman
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -18,7 +18,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 1.8
       - ==: bloodNightMobSetting
         mobName: ToxicEnderman
-        displayName: Toxic Enderman
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -30,7 +30,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
       Zombie:
       - ==: bloodNightMobSetting
         mobName: InvisibleZombie
-        displayName: Invisible Zombie
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -41,7 +41,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 3.0
       - ==: bloodNightMobSetting
         mobName: ArmoredZombie
-        displayName: Armored Zombie
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -52,7 +52,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 1.8
       - ==: bloodNightMobSetting
         mobName: SpeedZombie
-        displayName: Speed Zombie
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -64,7 +64,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
       Creeper:
       - ==: bloodNightMobSetting
         mobName: EnderCreeper
-        displayName: Ender Creeper
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -75,7 +75,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 2.0
       - ==: bloodNightMobSetting
         mobName: SpeedCreeper
-        displayName: Speed Creeper
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -86,7 +86,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 2.0
       - ==: bloodNightMobSetting
         mobName: GhostCreeper
-        displayName: Ghost Creeper
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -97,7 +97,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 3.0
       - ==: bloodNightMobSetting
         mobName: ToxicCreeper
-        displayName: Toxic Creeper
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -108,7 +108,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 1.0
       - ==: bloodNightMobSetting
         mobName: UnstableCreeper
-        displayName: Unstable Creeper
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -119,7 +119,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 1.5
       - ==: bloodNightMobSetting
         mobName: NervousPoweredCreeper
-        displayName: Nervous Powered Creeper
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -131,7 +131,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
       Spider:
       - ==: bloodNightMobSetting
         mobName: BlazeRider
-        displayName: Blaze Rider
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -142,7 +142,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 2.3
       - ==: bloodNightMobSetting
         mobName: SpeedSkeletonRider
-        displayName: Speed Skeleton Rider
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -153,7 +153,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 2.3
       - ==: bloodNightMobSetting
         mobName: WitherSkeletonRider
-        displayName: Wither Skeleton Rider
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -165,7 +165,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
       Phantom:
       - ==: bloodNightMobSetting
         mobName: FearfulPhantom
-        displayName: Fearful Phantom
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -176,7 +176,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 1.8
       - ==: bloodNightMobSetting
         mobName: FirePhantom
-        displayName: Fire Phantom
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -187,7 +187,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 2.2
       - ==: bloodNightMobSetting
         mobName: PhantomSoul
-        displayName: Phantom Soul
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -199,7 +199,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
       Skeleton:
       - ==: bloodNightMobSetting
         mobName: MagicSkeleton
-        displayName: Magic Skeleton
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -210,7 +210,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 1.0
       - ==: bloodNightMobSetting
         mobName: InvisibleSkeleton
-        displayName: Invisible Skeleton
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -222,7 +222,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
       Witch:
       - ==: bloodNightMobSetting
         mobName: ThunderWizard
-        displayName: Thunder Wizard
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -233,7 +233,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 1.0
       - ==: bloodNightMobSetting
         mobName: FireWizard
-        displayName: Fire Wizard
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -244,7 +244,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
         damage: 1.0
       - ==: bloodNightMobSetting
         mobName: WitherWizard
-        displayName: Wither Wizard
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
@@ -256,7 +256,7 @@ These can be used as a replacement for `worldsettings.mobSettings.mobTypes`
       Slime:
       - ==: bloodNightMobSetting
         mobName: ToxicSlime
-        displayName: Toxic Slime
+        displayName: ""
         active: true
         dropAmount: -1
         overrideDefaultDrops: false
