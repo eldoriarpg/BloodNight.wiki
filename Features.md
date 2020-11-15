@@ -2,17 +2,19 @@ Blood Night comes with a already large feature set.
 
 # Short Feature List
 
-- 23 unique Special Mobs (Flying Creeper, Blaze Rider, Toxic Enderman)
-- Modify damage and health of every special mob.
+- Over 20 unique Special Mobs (Flying Creeper, Blaze Rider, Toxic Enderman)
+- Modify damage and health of each special mob.
 - Modify damage and health of vanilla mobs.
-- Decide which night should be a Blood Night based on moon phase, random or interval.
+- Decide which night should be a Blood Night based on six different conditions like Moon Phase, Curve, interval etc.
 - Custom night duration if your nights are too short.
 - Custom drops with custom items. Configurable globally and/or for every mob.
+- Placeholders for Scoreboards
+- Play sounds to your players to scare them.
 - Per world settings
 - Configurable messages.
 - Multi language.
 - Fully configurable.
-- Ingame commands for nearly everything with tab completion or full UI support
+- Ingame commands for nearly everything with tab completion or full UI support.
 
 # Long features
 Blood Nights makes your players fear the night again.\
