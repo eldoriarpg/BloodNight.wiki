@@ -2,6 +2,8 @@
 
 ### We have a [Setup Guide](Getting-started), if you want to go straight ahead.
 
+### Please check the [FAQ](FAQ) before asking a question.
+
 A list of Features can be found on our **[feature page](features)**.
 
 This wiki contains a lot of useful information regarding the configuration and behavior of Blood Night.\
