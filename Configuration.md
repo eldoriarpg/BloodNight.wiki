@@ -40,7 +40,8 @@ config.yml
   ┣━ joinWorldWarning
   ┣━ updateReminder
   ┣━ autoUpdater
-  ┗━ beeFix
+  ┣━ beeFix
+  ┗━ spawnerDropSuppression
 ```
 
 Each world has its own config file.
@@ -180,6 +181,10 @@ The force that pushed the bee back was so strong that the bee forgot their entit
 But without it the server would skip the bee every time the bee tries to leave the hive.\
 The end.
 
+**spawnerDropSuppression** `default: true`\
+Valid Values: `true`, `false`\
+Suppress extra drops and multiplied exp when a mob was spawned by a spawner.
+
 # World Settings
 The world settings are a huge section of settings. Most of them can be changed via ingame commands.
 
@@ -294,14 +299,20 @@ Supported placeholders:
 - `{world}` will be replaced with the name of the world
 - `{player}` will be replaced with the name of the player. If a player placeholder is set the command will be executed one time per world player.
 
-**overrideNightDuration** `default: false`\
-Valid Values: `true`, `false`\
-Set this to true if you want to set the duration of a blood night by yourself.\
-If set to true the plugin will stop the time in the world and set it by itself.\
-_This can probably interfere with plugins, which manage the time of the world by themself. E.G. CMI real world time._
+**durationMode** `default: NORMAL`\
+Valid Values: `NORMAL`, `EXTENDED`, `RANGE`\
+This defines the night duration.\
+`NORMAL` will be the normal duration.
+`EXTENDED` will stretch the time between nightStart and nightEnd to the amount of seconds in `nightDuration`\
+`RANGE` will stretch the time between nightStart and nightEnd to a amount between `nightDuration` and `maxNightDuration`\
+
+_This can probably interfere with plugins, which manage the time of the world by themself. E.g. CMI real world time._
 
 **nightDuration** `default: 600`\
 The time a night should last in seconds. This is the time which needs to be passed between start and end tick of the blood night.
+
+**nightDuration** `default: 600`\
+The max time a night should last in seconds. Only used when `durationMode` is set to `RANGE`
 
 ## Mob Settings
 Mob Settings can be managed via the `manageMobs` and `manageMob` command.\
