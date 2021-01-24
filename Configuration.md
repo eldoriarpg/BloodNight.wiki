@@ -12,9 +12,15 @@
       * [Mob Setting](#mob-setting)
     * [Vanilla Mob Settings](#vanilla-mob-settings)
   * [Sound Settings](#sound-settings)
+  * [Death Actions](#death-actions)
+    * [Mob Death Actions](#mob-death-actions)
+    * [Player Death Actions](#player-death-actions)
 * [Shared Config Objects](#shared-config-objects)
   * [Drops](#drops)
   * [Sound Entry](#sound-entry)
+  * [Lightning Settings](#lightning-settings)
+  * [Shockwave Settings](#shockwave-settings)
+* [Effect Entry](#effect-entry)
  
 <!--/ToC-->
 Welcome to the configuration page.\
@@ -589,7 +595,7 @@ List of [shockwave effects](#Effect-Entry).
 Valid values: `0.0-1.0`\
 The min amount of the total duration when you are in the range of a shockwave
 
-# Effect Entry
+## Effect Entry
 A effect entry is used in multiple places. It looks a bit weird caused by the automatic serialization.\
 The duration is the max duration if the target is in the center of the shockwave.
 
