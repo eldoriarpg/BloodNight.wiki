@@ -101,6 +101,11 @@ Syntax: `nightSelection`\
 Permission: `bloodNight.admin.manageworld`\
 Manage the night selection settings for your server.
 
+## Death Actions
+Syntax: `deathActions <monster|player>`\
+Permission: `bloodNight.admin.managedeathactions`\
+Manage the death actions for monster and player
+
 ## Reload
 Syntax: `reload`\
 Permission: `bloodNight.admin.reload`\
