@@ -15,6 +15,7 @@
   * [Manage Night](#manage-night)
   * [Manage Worlds](#manage-worlds)
   * [Night Selection](#night-selection)
+  * [Death Actions](#death-actions)
   * [Reload](#reload)
   * [Spawn Mob](#spawn-mob)
  
