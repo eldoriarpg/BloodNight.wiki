@@ -105,17 +105,46 @@ worldSettings/worldname.yml
         ┣━ health
         ┣━ damageModifier
         ┗━ damage
-  ┗━ soundSettings
+  ┣━ soundSettings
     ┣━ minInterval
     ┣━ maxInterval
     ┣━ channel
     ┣━ startSounds
     ┣━ endSounds
     ┗━ randomSounds
+  ┗━ deathActionSettings
+    ┣━ mobDeathActions
+      ┣━ lightningSettings
+        ┣━ doLightning
+        ┣━ lightning
+        ┣━ doThunder
+        ┗━ thunder
+      ┣━ shockwaveSettings
+        ┣━ shockwaveProbability
+        ┣━ shockwavePower
+        ┣━ shockwaveRange
+        ┣━ shockwaveEffects
+        ┗━ minDuration
+    ┣━ playerDeathActions
+      ┣━ lightningSettings
+        ┣━ doLightning
+        ┣━ lightning
+        ┣━ doThunder
+        ┗━ thunder
+      ┣━ shockwaveSettings
+        ┣━ shockwaveProbability
+        ┣━ shockwavePower
+        ┣━ shockwaveRange
+        ┣━ shockwaveEffects
+        ┗━ minDuration
+      ┣━ deathCommands
+      ┣━ loseInvProbability
+      ┣━ loseExpProbability
+      ┗━ respawnEffects
 ```
 
 # Config consistency
-Every time you load the plugin the config will be loaded and safed afterwards. The config will only safe valid parts. so if you think you fucked up the config a bit just safe it and reload the plugin. this will remove invalid sections. However it is highly recommended to only edit the config if no ingame command is available for this part. 
+Every time you load the plugin the config will be loaded and saved afterwards. The config will only safe valid parts. so if you think you fucked up the config a bit just safe it and reload the plugin. this will remove invalid sections. However it is highly recommended to only edit the config if no ingame command is available for this part.
 
 # Version
 This is the version number. If you change it by yourself this can and will cause unexpected issues like wiping your config and other stuff.
@@ -168,15 +197,15 @@ It just downloads the new version from our servers, checks the hash of the file 
 
 **beeFix** `default: false`\
 Valid Values: `true`, `false`\
-If you used the plugin pre 0.7.0 you may have encountered the message `Skipping Entity with id`. Turn this on to fix it. Leave it enabled till the messages disappear. Do not activate it when you dont see these messages.
+If you used the plugin pre 0.7.0 you may have encountered the message `Skipping Entity with id`. Turn this on to fix it. Leave it enabled till the messages disappear. Do not activate it when you don't see these messages.
 
 How did this happen? Let me tell you a story:\
-There was once a world where bees werent allowed to spawn.\
+There was once a world where bees weren't allowed to spawn.\
 But one day a plugin bypassed this and released a bee into this world.\
 The purpose of this bee was to carry a creeper to make the creeper fly.\
 But the bee got in an argument with the creeper and left it.\
 After some time the bee found a bee hive and entered it.\
-Sadly the bee wasnt happy and wanted to leave the bee hive again, but the bee couldn't. Bee spawning was forbidden.\
+Sadly the bee wasn't happy and wanted to leave the bee hive again, but the bee couldn't. Bee spawning was forbidden.\
 The force that pushed the bee back was so strong that the bee forgot their entity id.\
 But without it the server would skip the bee every time the bee tries to leave the hive.\
 The end.
@@ -201,7 +230,7 @@ Creeper deal damage through explosions. If you use world guard or any other plug
 
 **alwaysManageCreepers** `default: true`\
 Valid Values: `true`, `false`\
-If the setting above is to true the block damage is always canceled. If you want to enable this only during blood nights set this to false.
+If the setting above is to true the block damage is always cancelled. If you want to enable this only during blood nights set this to false.
 
 ## Boss Bar Settings
 **enabled** `default: true`\
@@ -454,6 +483,37 @@ A list of sounds played at the endof a blood night. All sound will be played at 
 Valid Values: [Sounds](#Sound-Entry)\
 A list of sounds played during a blood night. One sound will be picked per player with a custom interval. Different sounds will be played to the players at different times.
 
+## Death Actions
+This config area can be changed with the `/bn deathActions` command. This part of the config is very complex. Its highly advisable to not edit it by hand.
+
+### Mob Death Actions
+**lightningSettings**\
+See [here](#Lightning-Settings)
+
+**shockwaveSettings**\
+See [here](#Shockwave-Settings)
+
+### Player Death Actions
+**lightningSettings**\
+See [here](#Lightning-Settings)
+
+**shockwaveSettings**\
+See [here](#Shockwave-Settings)
+
+**deathCommands**\
+A list of commands which will be executed when the player dies. Use `{player}` as a placeholder for the player name.
+
+**loseInvProbability**\
+Values: `0-100`\
+Probability that a player will lose its items instead of dropping them on death.
+
+**loseExpProbability**\
+Values: `0-100`\
+Probability that a player will lose the complete exp instead of dropping some.
+
+**respawnEffects**\
+A list of effects. See [Effect Entry](#Effect-Entry)
+
 # Shared Config Objects
 
 ## Drops
@@ -494,3 +554,52 @@ If you want to add new sound use this template
       volume:
       - 1.0
 ```
+
+## Lightning Settings
+**doLightning**\
+Valid values: `true`, `false`\
+Set to true to enable lightning.
+
+**lightning**\
+Valid values: `0-100`\
+The probability that a lightning occurs.
+
+**doThunder**\
+Valid values: `true`, `false`\
+Set to true to enable thunder.
+
+**thunder**\
+Valid values: `0-100`\
+The probability that a thunder occurs.
+
+## Shockwave Settings
+**shockwaveProbability**\
+Valid values: `0-100`\
+The probability of a shockwave
+
+**shockwaveRange**\
+Valid values: `0-60`\
+Range of the shockwave.
+
+**shockwaveEffects**\
+Valid values: `Please use the ingame commands`\
+List of [shockwave effects](#Effect-Entry).
+
+**minDuration**\
+Valid values: `0.0-1.0`\
+The min amount of the total duration when you are in the range of a shockwave
+
+# Effect Entry
+A effect entry is used in multiple places. It looks a bit weird caused by the automatic serialization.\
+The duration is the max duration if the target is in the center of the shockwave.
+
+```yaml
+- ==: eldoUtilitiesMapEntry
+  key: CONFUSION
+  object:
+    ==: bloodNightPotionEffectSettings
+    effectType: CONFUSION
+    duration: 10
+```
+key and Effect type can be one of [these](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)\
+The duration is the duration a player will have the effect. The duration my vary based on the implementation.
