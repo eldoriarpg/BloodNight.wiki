@@ -4,7 +4,7 @@ Blood Night provides some placeholders via the [PlaceholderAPI](https://www.spig
 **%bloodnight_probability%**\
 **%bloodnight_probability_n%**\
 This placeholder provides you the probability of the next or the Nth night.\
-The first placeholder is equal to `bloodnight_probability_1`
+The first placeholder is equal to `%bloodnight_probability_1%`
 
 ### Time Left
 **%bloodnight_seconds_left%**\
