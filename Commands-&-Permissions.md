@@ -116,3 +116,9 @@ Reload the plugin config.
 Syntax: `spawnmob <mobname>`\
 Permission: `bloodNight.admin.spawnmob`\
 Spawn a special mob
+
+# Permissions
+Other non command related permissions:
+| permission                        | purpose                                               |
+| --------------------------------- | ----------------------------------------------------- |
+| bloodnight.bypass.blockedcommands | Allows to execute blocked commands during blood night |
