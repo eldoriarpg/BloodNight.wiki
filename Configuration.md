@@ -47,7 +47,9 @@ config.yml
   ┣━ updateReminder
   ┣━ autoUpdater
   ┣━ beeFix
-  ┗━ spawnerDropSuppression
+  ┣━ spawnerDropSuppression
+  ┣━ ignoreSpawnerMobs
+  ┗━ blockedCommands
 ```
 
 Each world has its own config file.
@@ -219,6 +221,15 @@ The end.
 **spawnerDropSuppression** `default: true`\
 Valid Values: `true`, `false`\
 Suppress extra drops and multiplied exp when a mob was spawned by a spawner.
+
+**ignoreSpawnerMobs** `default: false`\
+Valid Values: `true`, `false`\
+Suppress extra drops and multiplied exp when a mob was spawned by a spawner.
+
+**blockedCommands** `default: []`\
+Contains a list of command which should not be executed during a blood night.\
+The player command is matched against this list. If the list contains the start of the command, it will be blocked.\
+E.g. `time` will block every command which starts with time. It will not block commands like `day` or `night`
 
 # World Settings
 The world settings are a huge section of settings. Most of them can be changed via ingame commands.
