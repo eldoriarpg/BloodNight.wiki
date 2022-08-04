@@ -1,41 +1,35 @@
 # Dependency
 Blood Night uses maven as dependency management.
 
-[![](https://jitpack.io/v/de.eldoria/BloodNight.svg)](https://jitpack.io/#de.eldoria/BloodNight)
+![Sonatype Nexus (Releases)](https://img.shields.io/nexus/maven-releases/de.eldoria/bloodnight-api?label=Release&logo=Release&server=https%3A%2F%2Feldonexus.de&style=for-the-badge)
+![Sonatype Nexus (Development)](https://img.shields.io/nexus/maven-dev/de.eldoria/bloodnight-api?label=DEV&logo=Release&server=https%3A%2F%2Feldonexus.de&style=for-the-badge)
+![Sonatype Nexus (Snapshots)](https://img.shields.io/nexus/s/de.eldoria/bloodnight-api?color=orange&label=Snapshot&server=https%3A%2F%2Feldonexus.de&style=for-the-badge)
+# Dependency
+Gradle
+``` kotlin
+repositories {
+    maven("https://eldonexus.de/repository/maven-public")
+}
 
-## Maven
-
-```xml
-        <repository>
-            <id>jitpack.io</id>
-            <url>https://jitpack.io</url>
-        </repository>
+dependencies {
+    implementation("de.eldoria", "bloodnight-api", "version")
+}
 ```
 
-```xml
-        <dependency>
-            <groupId>de.eldoria</groupId>
-            <artifactId>BloodNight</artifactId>
-            <version>{version}</version>
-        </dependency>
+Maven
+``` xml
+<repository>
+    <id>EldoNexus</id>
+    <url>https://eldonexus.de/repository/maven-public/</url>
+</repository>
+
+<dependency>
+    <groupId>de.eldoria</groupId>
+    <artifactId>bloodnight-api</artifactId>
+    <version>version</version>
+</dependency>
 ```
 
-## Gradle
-
-```css
-	allprojects {
-		repositories {
-			...
-			maven { url 'https://jitpack.io' }
-		}
-	}
-```
-
-```css
-	dependencies {
-	        implementation 'de.eldoria:BloodNight:{version}'
-	}
-```
 
 # Getting a API Instance
 To hook into Blood Night you can get yourself a BloodNightAPI instance.
